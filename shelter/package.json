@@ -1,0 +1,12 @@
+{
+  "name": "natours",
+  "author": "ARadomskaiaa",
+  "license": "ISC",
+  "dependencies": {
+    "sass": "^1.53.0"
+  },
+  "scripts": {
+    "watch:sass": "sass --watch assets/sass/pages:assets/css",
+    "build:css": "sass assets/sass/pages:assets/css"
+  }
+}
